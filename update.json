@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.8",
+  "versionCode": 18,
+  "versionName": "2.9",
   "apkUrl": "https://raw.githubusercontent.com/AciLNiBoss/AclMulti-Release/MLBB/AclMulti.apk",
-  "notes": "ProxyScrape SOCKS5 otomatis: ambil daftar, uji banyak proxy sekaligus, simpan yang berhasil, lalu langsung hubungkan tanpa API key."
+  "notes": "SSH otomatis dari daftar/link: tempel daftar akun SSH, aplikasi menguji semuanya, menyimpan yang berhasil, lalu langsung menghubungkan."
 }
