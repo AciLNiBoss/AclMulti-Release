@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "3.1",
+  "versionCode": 21,
+  "versionName": "3.2",
   "apkUrl": "https://raw.githubusercontent.com/AciLNiBoss/AclMulti-Release/MLBB/AclMulti.apk",
-  "notes": "Perbaikan update dari aplikasi: validasi tanda tangan APK tidak lagi gagal palsu di sebagian HP. Plus VPS InstaBox."
+  "notes": "InstaBox diperbaiki: aplikasi menjalankan SOCKS5 di dalam VPS lewat SSH lalu meneruskan tunnel ke sana, plus pesan penyebab gagal yang detail."
 }
