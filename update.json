@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "3.2",
+  "versionCode": 22,
+  "versionName": "3.3",
   "apkUrl": "https://raw.githubusercontent.com/AciLNiBoss/AclMulti-Release/MLBB/AclMulti.apk",
-  "notes": "InstaBox diperbaiki: aplikasi menjalankan SOCKS5 di dalam VPS lewat SSH lalu meneruskan tunnel ke sana, plus pesan penyebab gagal yang detail."
+  "notes": "Perbaikan Algorithm negotiation fail SSH InstaBox: dukungan curve25519, ed25519, dan chacha20 lewat BouncyCastle."
 }
