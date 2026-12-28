@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.6",
+  "versionCode": 16,
+  "versionName": "2.7",
   "apkUrl": "https://raw.githubusercontent.com/AciLNiBoss/AclMulti-Release/MLBB/AclMulti.apk",
-  "notes": "Auto-update aktif lewat repo rilis publik khusus APK dan update.json. Source code tetap private."
+  "notes": "Wallpaper dan tema, background maskot, Webshare API otomatis, SSH private key, unduhan blob, nada kirim, mode wajib koneksi, draft kreasi dan broadcast lokal."
 }
