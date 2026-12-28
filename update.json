@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.9",
+  "versionCode": 19,
+  "versionName": "3.0",
   "apkUrl": "https://raw.githubusercontent.com/AciLNiBoss/AclMulti-Release/MLBB/AclMulti.apk",
-  "notes": "SSH otomatis dari daftar/link: tempel daftar akun SSH, aplikasi menguji semuanya, menyimpan yang berhasil, lalu langsung menghubungkan."
+  "notes": "VPS InstaBox: tempel token SSH ibssh_ dari dashboard, aplikasi menguji dan menghubungkan tunnel-nya."
 }
