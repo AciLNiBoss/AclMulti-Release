@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "3.3",
+  "versionCode": 23,
+  "versionName": "3.4",
   "apkUrl": "https://raw.githubusercontent.com/AciLNiBoss/AclMulti-Release/MLBB/AclMulti.apk",
-  "notes": "Perbaikan Algorithm negotiation fail SSH InstaBox: dukungan curve25519, ed25519, dan chacha20 lewat BouncyCastle."
+  "notes": "Aktivitas loading berputar dengan langkah proses saat menghubungkan SSH/proxy/VLESS, proxy WebView dibersihkan cache dan dimuat ulang, tombol Cek IP di Dalam Aplikasi."
 }
