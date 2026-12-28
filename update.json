@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.7",
+  "versionCode": 17,
+  "versionName": "2.8",
   "apkUrl": "https://raw.githubusercontent.com/AciLNiBoss/AclMulti-Release/MLBB/AclMulti.apk",
-  "notes": "Wallpaper dan tema, background maskot, Webshare API otomatis, SSH private key, unduhan blob, nada kirim, mode wajib koneksi, draft kreasi dan broadcast lokal."
+  "notes": "ProxyScrape SOCKS5 otomatis: ambil daftar, uji banyak proxy sekaligus, simpan yang berhasil, lalu langsung hubungkan tanpa API key."
 }
