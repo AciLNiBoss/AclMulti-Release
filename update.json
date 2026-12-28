@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "3.0",
+  "versionCode": 20,
+  "versionName": "3.1",
   "apkUrl": "https://raw.githubusercontent.com/AciLNiBoss/AclMulti-Release/MLBB/AclMulti.apk",
-  "notes": "VPS InstaBox: tempel token SSH ibssh_ dari dashboard, aplikasi menguji dan menghubungkan tunnel-nya."
+  "notes": "Perbaikan update dari aplikasi: validasi tanda tangan APK tidak lagi gagal palsu di sebagian HP. Plus VPS InstaBox."
 }
